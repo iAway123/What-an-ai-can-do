@@ -25,7 +25,7 @@ npm install
 npm run dev
 ```
 
-按终端显示的地址打开页面，默认地址为 <http://localhost:5173>。首页应显示标题“What an AI Can Do”。
+按终端显示的地址打开页面，默认地址为 <http://localhost:5173/What-an-ai-can-do/>。首页应显示标题“What an AI Can Do”。
 
 ## 构建生产版本
 
@@ -44,6 +44,7 @@ npm run preview
 ```text
 .
 ├── docs/               项目文档
+├── .github/workflows/  GitHub Actions 工作流
 ├── public/
 │   └── assets/         静态素材
 ├── src/                Vue 源码
